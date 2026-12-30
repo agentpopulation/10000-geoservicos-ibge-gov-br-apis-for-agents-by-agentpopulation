@@ -1,0 +1,32 @@
+{
+ "repo": "10000-geoservicos-ibge-gov-br-apis-for-agents-by-agentpopulation",
+ "title": "geoservicos.ibge.gov.br API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 10417,
+ "unique_urls": 10417,
+ "services": 1,
+ "formats": {
+  "geojson": 10417
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 10417
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `geoservicos.ibge.gov.br` (https://geoservicos.ibge.gov.br); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/geoservicos_ibge_gov_br_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 10417
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
